@@ -1,0 +1,95 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "comment": "Brand token template. Copy this for each new brand. Fill in $value fields.",
+
+  "color": {
+    "brand": {
+      "primary": {
+        "50":  { "$value": "{color.global.blue.50}",  "$type": "color", "$description": "Lightest primary tint" },
+        "100": { "$value": "{color.global.blue.100}", "$type": "color" },
+        "200": { "$value": "{color.global.blue.200}", "$type": "color" },
+        "300": { "$value": "{color.global.blue.300}", "$type": "color" },
+        "400": { "$value": "{color.global.blue.400}", "$type": "color" },
+        "500": { "$value": "{color.global.blue.500}", "$type": "color", "$description": "Primary brand color" },
+        "600": { "$value": "{color.global.blue.600}", "$type": "color" },
+        "700": { "$value": "{color.global.blue.700}", "$type": "color" },
+        "800": { "$value": "{color.global.blue.800}", "$type": "color" },
+        "900": { "$value": "{color.global.blue.900}", "$type": "color" },
+        "950": { "$value": "{color.global.blue.950}", "$type": "color", "$description": "Darkest primary shade" }
+      }
+    },
+    "semantic": {
+      "action": {
+        "default":  { "$value": "{color.brand.primary.500}", "$type": "color" },
+        "hover":    { "$value": "{color.brand.primary.600}", "$type": "color" },
+        "active":   { "$value": "{color.brand.primary.700}", "$type": "color" },
+        "disabled": { "$value": "{color.brand.neutral.300}", "$type": "color" }
+      },
+      "feedback": {
+        "success": { "$value": "{color.global.green.500}", "$type": "color" },
+        "warning": { "$value": "{color.global.amber.500}", "$type": "color" },
+        "error":   { "$value": "{color.global.red.500}",   "$type": "color" },
+        "info":    { "$value": "{color.global.blue.500}",  "$type": "color" }
+      }
+    }
+  },
+
+  "typography": {
+    "fontFamily": {
+      "display": { "$value": "Inter, sans-serif", "$type": "fontFamily" },
+      "body":    { "$value": "Inter, sans-serif", "$type": "fontFamily" },
+      "mono":    { "$value": "JetBrains Mono, monospace", "$type": "fontFamily" }
+    },
+    "fontSize": {
+      "xs":  { "$value": "12px", "$type": "dimension" },
+      "sm":  { "$value": "14px", "$type": "dimension" },
+      "md":  { "$value": "16px", "$type": "dimension" },
+      "lg":  { "$value": "18px", "$type": "dimension" },
+      "xl":  { "$value": "20px", "$type": "dimension" },
+      "2xl": { "$value": "24px", "$type": "dimension" },
+      "3xl": { "$value": "30px", "$type": "dimension" },
+      "4xl": { "$value": "36px", "$type": "dimension" },
+      "5xl": { "$value": "48px", "$type": "dimension" }
+    },
+    "fontWeight": {
+      "regular": { "$value": "400", "$type": "fontWeight" },
+      "medium":  { "$value": "500", "$type": "fontWeight" },
+      "semibold": { "$value": "600", "$type": "fontWeight" },
+      "bold":    { "$value": "700", "$type": "fontWeight" }
+    },
+    "lineHeight": {
+      "tight":   { "$value": "1.2", "$type": "number" },
+      "normal":  { "$value": "1.5", "$type": "number" },
+      "relaxed": { "$value": "1.75", "$type": "number" }
+    }
+  },
+
+  "spacing": {
+    "1":  { "$value": "4px",  "$type": "dimension" },
+    "2":  { "$value": "8px",  "$type": "dimension" },
+    "3":  { "$value": "12px", "$type": "dimension" },
+    "4":  { "$value": "16px", "$type": "dimension" },
+    "5":  { "$value": "20px", "$type": "dimension" },
+    "6":  { "$value": "24px", "$type": "dimension" },
+    "8":  { "$value": "32px", "$type": "dimension" },
+    "10": { "$value": "40px", "$type": "dimension" },
+    "12": { "$value": "48px", "$type": "dimension" },
+    "16": { "$value": "64px", "$type": "dimension" }
+  },
+
+  "borderRadius": {
+    "none": { "$value": "0px",   "$type": "dimension" },
+    "sm":   { "$value": "4px",   "$type": "dimension" },
+    "md":   { "$value": "8px",   "$type": "dimension" },
+    "lg":   { "$value": "12px",  "$type": "dimension" },
+    "xl":   { "$value": "16px",  "$type": "dimension" },
+    "full": { "$value": "9999px","$type": "dimension" }
+  },
+
+  "shadow": {
+    "sm": { "$value": "0 1px 2px rgba(0,0,0,0.05)", "$type": "shadow" },
+    "md": { "$value": "0 4px 6px rgba(0,0,0,0.07)", "$type": "shadow" },
+    "lg": { "$value": "0 10px 15px rgba(0,0,0,0.1)", "$type": "shadow" },
+    "xl": { "$value": "0 20px 25px rgba(0,0,0,0.1)", "$type": "shadow" }
+  }
+}
